@@ -18,20 +18,13 @@ I completed my degree approximately six months ago; my formal degree certificate
 
 ## Technology
 
-**Frontend**  
-<img src="https://skillicons.dev/icons?i=html,css,react,vite" height="36" alt="HTML, CSS, React, and Vite" />
-
-**Backend**  
-<img src="https://skillicons.dev/icons?i=nodejs,express" height="36" alt="Node.js and Express.js" />
-
-**Database**  
-<img src="https://skillicons.dev/icons?i=mongodb" height="36" alt="MongoDB" /> &nbsp; MongoDB Atlas
-
-**Programming languages**  
-<img src="https://skillicons.dev/icons?i=js,ts" height="36" alt="JavaScript and TypeScript" />
-
-**Development tools**  
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" height="36" alt="Git, GitHub, VS Code, and Postman" />
+| Category | Technologies |
+| --- | --- |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react,vite" height="36" alt="HTML, CSS, React, and Vite" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express" height="36" alt="Node.js and Express.js" /> |
+| **Database** | <img src="https://skillicons.dev/icons?i=mongodb" height="36" alt="MongoDB" /> MongoDB Atlas |
+| **Programming languages** | <img src="https://skillicons.dev/icons?i=js,ts" height="36" alt="JavaScript and TypeScript" /> |
+| **Development tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" height="36" alt="Git, GitHub, VS Code, and Postman" /> |
 
 ## Featured projects
 
