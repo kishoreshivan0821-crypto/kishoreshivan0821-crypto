@@ -1,8 +1,6 @@
 <div align="center">
 
-# Kishoreshivan K
-
-**Aspiring Full-Stack Developer** &nbsp;·&nbsp; **Software Engineering** &nbsp;·&nbsp; **MERN Stack**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1020,55:111827,100:211b45&height=190&section=header&text=Kishoreshivan%20K&fontSize=42&fontColor=f0f6fc&fontAlignY=42&desc=Aspiring%20Full-Stack%20Developer%20%7C%20Software%20Engineering%20%7C%20MERN%20Stack&descAlignY=68&descSize=16" width="100%" alt="Kishoreshivan K — Aspiring Full-Stack Developer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3500&pause=1400&color=8B9CF6&center=true&vCenter=true&width=560&lines=Building+practical+web+applications;Learning+by+designing+and+shipping;Focused+on+usability%2C+performance+%26+craft" alt="Building practical web applications; learning by designing and shipping; focused on usability, performance and craft" />
 
@@ -21,19 +19,19 @@ I completed my degree approximately six months ago; my formal degree certificate
 ## Technology
 
 **Frontend**  
-<img src="https://skillicons.dev/icons?i=html,css,react,vite" height="40" alt="HTML, CSS, React, and Vite" />
+<img src="https://skillicons.dev/icons?i=html,css,react,vite" height="36" alt="HTML, CSS, React, and Vite" />
 
 **Backend**  
-<img src="https://skillicons.dev/icons?i=nodejs,express" height="40" alt="Node.js and Express.js" />
+<img src="https://skillicons.dev/icons?i=nodejs,express" height="36" alt="Node.js and Express.js" />
 
 **Database**  
-<img src="https://skillicons.dev/icons?i=mongodb" height="40" alt="MongoDB" /> &nbsp; MongoDB Atlas
+<img src="https://skillicons.dev/icons?i=mongodb" height="36" alt="MongoDB" /> &nbsp; MongoDB Atlas
 
 **Programming languages**  
-<img src="https://skillicons.dev/icons?i=js,ts" height="40" alt="JavaScript and TypeScript" />
+<img src="https://skillicons.dev/icons?i=js,ts" height="36" alt="JavaScript and TypeScript" />
 
 **Development tools**  
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" height="40" alt="Git, GitHub, VS Code, and Postman" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" height="36" alt="Git, GitHub, VS Code, and Postman" />
 
 ## Featured projects
 
@@ -66,8 +64,6 @@ Growing my full-stack development skills by building practical applications and 
 
 - **Portfolio:** [kishoreshivan-portfolio.vercel.app](https://kishoreshivan-portfolio.vercel.app)
 - **GitHub:** [@kishoreshivan0821-crypto](https://github.com/kishoreshivan0821-crypto)
-
-LinkedIn is omitted because I don’t have a verified profile URL to link.
 
 ---
 
