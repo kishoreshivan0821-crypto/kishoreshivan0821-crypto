@@ -2,60 +2,72 @@
 
 # Kishoreshivan K
 
-**Aspiring Full-Stack Developer · MERN-focused**
+**Aspiring Full-Stack Developer** &nbsp;·&nbsp; **Software Engineering** &nbsp;·&nbsp; **MERN Stack**
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3500&pause=1200&color=9B8AFB&center=true&vCenter=true&width=560&lines=Building+thoughtful+web+experiences;Focused+on+usability%2C+performance+%26+design" alt="Building thoughtful web experiences; focused on usability, performance and design" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3500&pause=1400&color=8B9CF6&center=true&vCenter=true&width=560&lines=Building+practical+web+applications;Learning+by+designing+and+shipping;Focused+on+usability%2C+performance+%26+craft" alt="Building practical web applications; learning by designing and shipping; focused on usability, performance and craft" />
 
-[Portfolio](https://kishoreshivan-portfolio.vercel.app) &nbsp;·&nbsp; [GitHub](https://github.com/kishoreshivan0821-crypto) &nbsp;·&nbsp; [Repositories](https://github.com/kishoreshivan0821-crypto?tab=repositories)
+[Portfolio](https://kishoreshivan-portfolio.vercel.app) &nbsp;·&nbsp; [GitHub](https://github.com/kishoreshivan0821-crypto) &nbsp;·&nbsp; [Public repositories](https://github.com/kishoreshivan0821-crypto?tab=repositories)
 
 </div>
 
 ---
 
-## Profile
+## About
 
-Mechanical Engineering graduate from Tamil Nadu, India, now focused on full-stack web development. I enjoy turning ideas into polished, practical interfaces and growing my skills through hands-on projects. My work is guided by usability, performance, and thoughtful design.
+I’m a **B.E. Mechanical Engineering graduate** from Tamil Nadu, India, transitioning into software development. I’m building practical web applications and developing my full-stack skills through hands-on projects, with a focus on clear user experiences, performance, and thoughtful design.
+
+I completed my degree approximately six months ago; my formal degree certificate is expected in approximately three months.
 
 ## Technology
 
-| Category | Technologies |
-| --- | --- |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,react,ts,vite" alt="HTML, CSS, JavaScript, React, TypeScript, Vite" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express.js" /> |
-| **Database** | <img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" /> MongoDB Atlas |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Git, GitHub, VS Code, Postman" /> |
+**Frontend**  
+<img src="https://skillicons.dev/icons?i=html,css,react,vite" height="40" alt="HTML, CSS, React, and Vite" />
 
-## Selected work
+**Backend**  
+<img src="https://skillicons.dev/icons?i=nodejs,express" height="40" alt="Node.js and Express.js" />
+
+**Database**  
+<img src="https://skillicons.dev/icons?i=mongodb" height="40" alt="MongoDB" /> &nbsp; MongoDB Atlas
+
+**Programming languages**  
+<img src="https://skillicons.dev/icons?i=js,ts" height="40" alt="JavaScript and TypeScript" />
+
+**Development tools**  
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" height="40" alt="Git, GitHub, VS Code, and Postman" />
+
+## Featured projects
 
 ### [Personal Portfolio](https://kishoreshivan-portfolio.vercel.app)
-A personal portfolio showcasing projects, skills, certifications, and contact information. The public repository describes it as a MERN-stack portfolio; its frontend uses React, Vite, and TypeScript.
+A personal portfolio presenting projects, skills, certifications, and contact information. The public repository describes it as a MERN-stack portfolio; its frontend uses React, Vite, and TypeScript.
 
-**Links:** [Live site](https://kishoreshivan-portfolio.vercel.app) · [Source repository](https://github.com/kishoreshivan0821-crypto/kishoreshivan-portfolio)
+[Visit the portfolio](https://kishoreshivan-portfolio.vercel.app) &nbsp;·&nbsp; [View the source repository](https://github.com/kishoreshivan0821-crypto/kishoreshivan-portfolio)
 
 ### MOTION AI
-Project details and a public repository link aren’t available to verify yet. I’ll add a project summary and link when those details are ready to share.
+MOTION AI is a project name I’ve identified for my portfolio. I don’t have verified public project details or a public source URL to share here, so I’m not making claims about its features or completion status.
 
 ## GitHub activity
 
 <p align="center">
   <a href="https://github.com/kishoreshivan0821-crypto">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=kishoreshivan0821-crypto&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=a78bfa" alt="GitHub profile statistics for Kishoreshivan K" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=kishoreshivan0821-crypto&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9&amp;icon_color=a78bfa" alt="GitHub profile statistics for Kishoreshivan K" />
   </a>
   <a href="https://github.com/kishoreshivan0821-crypto?tab=repositories">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kishoreshivan0821-crypto&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Most-used languages across public repositories" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kishoreshivan0821-crypto&amp;layout=compact&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9" alt="Most-used languages in public repositories" />
   </a>
 </p>
 
-See my [GitHub profile](https://github.com/kishoreshivan0821-crypto) for the official contribution graph and recent activity. Statistics images are generated by GitHub Readme Stats and may occasionally be unavailable.
+The cards are generated by [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats) and may occasionally be unavailable. For first-party contribution activity, visit the [GitHub profile](https://github.com/kishoreshivan0821-crypto).
 
 ## Current focus
 
-Building full-stack skills through practical projects, with continued interest in usable interfaces, performance, and thoughtful product design.
+Growing my full-stack development skills by building practical applications and refining the details that make software useful: usability, performance, and maintainable implementation.
 
 ## Connect
 
 - **Portfolio:** [kishoreshivan-portfolio.vercel.app](https://kishoreshivan-portfolio.vercel.app)
 - **GitHub:** [@kishoreshivan0821-crypto](https://github.com/kishoreshivan0821-crypto)
+
+LinkedIn is omitted because I don’t have a verified profile URL to link.
 
 ---
 
