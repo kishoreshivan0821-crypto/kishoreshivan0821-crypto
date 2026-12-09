@@ -1,63 +1,66 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1020,55:111827,100:211b45&height=190&section=header&text=Kishoreshivan%20K&fontSize=42&fontColor=f0f6fc&fontAlignY=42&desc=Aspiring%20Full-Stack%20Developer%20%7C%20Software%20Engineering%20%7C%20MERN%20Stack&descAlignY=68&descSize=16" width="100%" alt="Kishoreshivan K — Aspiring Full-Stack Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:38BDF8,100:8B5CF6&amp;height=220&amp;section=header&amp;text=Kishore%20Shivan&amp;fontSize=44&amp;fontColor=E2E8F0&amp;fontAlignY=42&amp;desc=Aspiring%20Full-Stack%20Developer%20%7C%20MERN%20Stack%20Developer&amp;descAlignY=68&amp;descSize=16" width="100%" alt="Kishore Shivan — Aspiring Full-Stack Developer and MERN Stack Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3500&pause=1400&color=8B9CF6&center=true&vCenter=true&width=560&lines=Building+practical+web+applications;Learning+by+designing+and+shipping;Focused+on+usability%2C+performance+%26+craft" alt="Building practical web applications; learning by designing and shipping; focused on usability, performance and craft" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=500&amp;size=18&amp;duration=3500&amp;pause=1400&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Aspiring+Full-Stack+Developer;MERN+Stack+Developer;Software+Engineering+Enthusiast;Building+Modern+Web+Applications" width="650" alt="Typing animation introducing Kishore Shivan as an aspiring full-stack developer, MERN stack developer, and software engineering enthusiast" />
 
-[Portfolio](https://kishoreshivan-portfolio.vercel.app) &nbsp;·&nbsp; [GitHub](https://github.com/kishoreshivan0821-crypto) &nbsp;·&nbsp; [Public repositories](https://github.com/kishoreshivan0821-crypto?tab=repositories)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&amp;logo=vercel&amp;logoColor=38BDF8)](https://kishoreshivan-portfolio.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=E2E8F0)](https://github.com/kishoreshivan0821-crypto)
+[![Public Repositories](https://img.shields.io/badge/Public_Repositories-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=8B5CF6)](https://github.com/kishoreshivan0821-crypto?tab=repositories)
 
 </div>
 
----
+## About Me
 
-## About
+I am a **B.E. Mechanical Engineering graduate** transitioning into software development. I am focused on full-stack web development, modern application design, and continuous learning through practical projects.
 
-I’m a **B.E. Mechanical Engineering graduate** from Tamil Nadu, India, transitioning into software development. I’m building practical web applications and developing my full-stack skills through hands-on projects, with a focus on clear user experiences, performance, and thoughtful design.
+I completed my degree, and my formal degree certificate is pending.
 
-I completed my degree approximately six months ago; my formal degree certificate is expected in approximately three months.
+My interests include building responsive, user-focused web applications, solving implementation problems, and developing maintainable frontend and backend systems.
 
-## Technology
+## Professional Highlights
 
-| Category | Technologies |
-| --- | --- |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react,vite" height="36" alt="HTML, CSS, React, and Vite" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express" height="36" alt="Node.js and Express.js" /> |
-| **Database** | <img src="https://skillicons.dev/icons?i=mongodb" height="36" alt="MongoDB" /> MongoDB Atlas |
-| **Programming languages** | <img src="https://skillicons.dev/icons?i=js,ts" height="36" alt="JavaScript and TypeScript" /> |
-| **Development tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" height="36" alt="Git, GitHub, VS Code, and Postman" /> |
+- **Full-Stack Development:** Developing full-stack skills through practical web projects.
+- **Frontend:** Building with React, Vite, and TypeScript in my public portfolio project.
+- **Backend and Data:** Using Node.js, Express.js, MongoDB, and Mongoose in the portfolio project stack.
+- **Practical Learning:** Improving through project-based implementation, testing, and continuous iteration.
 
-## Featured projects
+## Technology Stack
 
-### [Personal Portfolio](https://kishoreshivan-portfolio.vercel.app)
-A personal portfolio presenting projects, skills, certifications, and contact information. The public repository describes it as a MERN-stack portfolio; its frontend uses React, Vite, and TypeScript.
+**Frontend:** React · Vite · TypeScript
 
-[Visit the portfolio](https://kishoreshivan-portfolio.vercel.app) &nbsp;·&nbsp; [View the source repository](https://github.com/kishoreshivan0821-crypto/kishoreshivan-portfolio)
+**Backend:** Node.js · Express.js
 
-### MOTION AI
-MOTION AI is a project name I’ve identified for my portfolio. I don’t have verified public project details or a public source URL to share here, so I’m not making claims about its features or completion status.
+**Database:** MongoDB · Mongoose
 
-## GitHub activity
+## Featured Projects
+
+| Project | Description | Technologies | Links |
+| --- | --- | --- | --- |
+| **Personal Portfolio** | A personal MERN-stack portfolio presenting projects, skills, and profile information. | React, Vite, TypeScript, Node.js, Express.js, MongoDB | [Live Demo](https://kishoreshivan-portfolio.vercel.app) · [Source](https://github.com/kishoreshivan0821-crypto/kishoreshivan-portfolio) |
+
+MOTION AI is not included because no verified public repository or public demonstration is available.
+
+## GitHub Activity
 
 <p align="center">
   <a href="https://github.com/kishoreshivan0821-crypto">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=kishoreshivan0821-crypto&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9&amp;icon_color=a78bfa" alt="GitHub profile statistics for Kishoreshivan K" />
+    <img src="https://img.shields.io/badge/View_GitHub_Profile-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=38BDF8" alt="View GitHub profile" />
   </a>
   <a href="https://github.com/kishoreshivan0821-crypto?tab=repositories">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kishoreshivan0821-crypto&amp;layout=compact&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9" alt="Most-used languages in public repositories" />
+    <img src="https://img.shields.io/badge/View_Public_Repositories-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=8B5CF6" alt="View public repositories" />
   </a>
 </p>
 
-The cards are generated by [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats) and may occasionally be unavailable. For first-party contribution activity, visit the [GitHub profile](https://github.com/kishoreshivan0821-crypto).
-
-## Current focus
-
-Growing my full-stack development skills by building practical applications and refining the details that make software useful: usability, performance, and maintainable implementation.
+For first-party repository and contribution activity, visit [my GitHub profile](https://github.com/kishoreshivan0821-crypto).
 
 ## Connect
 
-- **Portfolio:** [kishoreshivan-portfolio.vercel.app](https://kishoreshivan-portfolio.vercel.app)
-- **GitHub:** [@kishoreshivan0821-crypto](https://github.com/kishoreshivan0821-crypto)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&amp;logo=vercel&amp;logoColor=38BDF8)](https://kishoreshivan-portfolio.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=E2E8F0)](https://github.com/kishoreshivan0821-crypto)
 
----
+<div align="center">
 
-<p align="center"><sub>Open to learning, building, and thoughtful collaboration.</sub></p>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:1E293B,100:8B5CF6&amp;height=100&amp;section=footer" width="100%" alt="Subtle obsidian and violet footer wave" />
+
+</div>
